@@ -1,0 +1,7 @@
+{
+  "items": [
+    { "id": 1, "name": "Apple",  "category": "Fruit",     "value": 1.50 },
+    { "id": 2, "name": "Banana", "category": "Fruit",     "value": 0.80 },
+    { "id": 3, "name": "Carrot", "category": "Vegetable", "value": 1.20 }
+  ]
+}
